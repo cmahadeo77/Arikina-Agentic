@@ -32,6 +32,11 @@ Each stage is an agent. The agents compose into a full commercial workflow with 
 | `payments/` | USDC escrow smart contract for cross-border supplier payments — funds release on COA PASS | Active |
 | `orchestrator/` | Top-level orchestration agent — routes tasks, manages state across sub-agents | In progress |
 
+> **Where the code lives:** this repo is the umbrella overview. The module directories above are not in this repo yet; implementation lives in sibling repos:
+> - `discovery/` → [ingredient-sourcing-agent](https://github.com/cmahadeo77/ingredient-sourcing-agent)
+> - `coa-validation/` and `formulation/` → [formulation-sourcing-automation](https://github.com/cmahadeo77/formulation-sourcing-automation)
+> - `payments/` → [stablecoin-b2b-sourcing](https://github.com/cmahadeo77/stablecoin-b2b-sourcing)
+
 ---
 
 ## Why Ingredients
