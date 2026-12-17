@@ -34,6 +34,15 @@ Each stage is an agent. The agents compose into a full commercial workflow with 
 
 ---
 
+## Recent Progress (Q4 2026)
+
+- **Lot traceability:** a lot-passport prototype on Sui testnet records a real organic castor lot with its COA fingerprint and chain of custody.
+- **Demand side:** a BD and customer-care agent (prospecting, lead nurture, customer care, inbox triage) is code-complete and running in dry-run mode.
+- **Market intelligence:** a recurring ingredient spotlight program (cinnamon bark, eucalyptus, amla, peppermint, castor, moringa) now publishes to arikina.com alongside an end-of-year market insights report.
+- **Own-brand line:** RūAura by arikina, botanical balms made from the same India-sourced ingredients, launched on arikina.com.
+
+---
+
 ## Why Ingredients
 
 Every B2B vertical that requires document-gated, compliance-aware procurement has the same underlying structure. The naturals supply chain is where this thesis is being stress-tested — in production, at real commercial scale.
